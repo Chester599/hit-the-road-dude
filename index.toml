@@ -6,6 +6,11 @@ hash = "3a86a44cd78e5e68d7524bc747ec0ca01151ff11ddfde2cb51fc94e4bf502ac7"
 preserve = true
 
 [[files]]
+file = "config/rrv/client_settings.json"
+hash = "a22a4e1acd8957fa7476415fa6c64a7f539777a3d10f314ddef59c085f193a6d"
+preserve = true
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "f66fd2fb47d034a94e38f60b955f160d4a385ea6fd543d0ad048f6100169b51d"
 metafile = true
