@@ -411,6 +411,11 @@ hash = "66ee207cf37ab9d904eb1076bc97b8e534b9e1fba681738c0d9287a3c8334104"
 metafile = true
 
 [[files]]
+file = "mods/universal-bone-meal.pw.toml"
+hash = "03eb3ef4c0373fbc95f282be4b2a77eb4e3d2307165f155141ac2de83ee14261"
+metafile = true
+
+[[files]]
 file = "mods/veinminer.pw.toml"
 hash = "9b0654dfbb36f262a4e26759c96330025fbf8848d11b0f44b6a16fb3bc0ae574"
 metafile = true
