@@ -286,11 +286,6 @@ hash = "988d6d0d93e1e2c32d476ea08582c0ad2dc7f9d22bad2c1c3fbb9c1cf68b1155"
 metafile = true
 
 [[files]]
-file = "mods/macaws-trapdoors.pw.toml"
-hash = "0eb2094b80b265821e88fce04d3f68f3fe1037339c9c82aa3a39ee1f6113685e"
-metafile = true
-
-[[files]]
 file = "mods/malilib.pw.toml"
 hash = "1871c22c630bf80a94b304e2da68f2e16739c7356d6e27e952c304b992d636f8"
 metafile = true
@@ -368,6 +363,11 @@ metafile = true
 [[files]]
 file = "mods/signed-paintings.pw.toml"
 hash = "4e412582f0e777e04176b1feeca6e2bfcc68e527b2fc27c4970009507cd31334"
+metafile = true
+
+[[files]]
+file = "mods/simple-inventory-mending.pw.toml"
+hash = "2bca48b6e5f89361aaf971de9ac4e6c8354409dc5b05554b7c37e7e10513e664"
 metafile = true
 
 [[files]]

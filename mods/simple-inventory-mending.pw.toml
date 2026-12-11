@@ -1,0 +1,13 @@
+name = "Simple Inventory Mending"
+filename = "simple_inventory_mending-1.0.0-universal.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3EurKEEz/versions/W9GwwN0j/simple_inventory_mending-1.0.0-universal.jar"
+hash-format = "sha512"
+hash = "808b01c071046cfe03f4f459c0ee19ae7051ea9c1049a952585148c8941d0d294e599108a727c3ebf6b091ae073f7e293969c2f90f60a597dc34a20c4b3e76c7"
+
+[update]
+[update.modrinth]
+mod-id = "3EurKEEz"
+version = "W9GwwN0j"
