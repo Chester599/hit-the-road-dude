@@ -221,6 +221,11 @@ hash = "692b2cda50819c4b2f4509ba6e8e96df8acfe80a59f17a9d20547df18610c582"
 metafile = true
 
 [[files]]
+file = "mods/inventory-mending.pw.toml"
+hash = "998e8f7ccc7e110f725afb89a54c480b4159f80d5b7a1340f5b5a0e1abea956d"
+metafile = true
+
+[[files]]
 file = "mods/inventory-profiles-next.pw.toml"
 hash = "cdb4ed01a1131d41ce49a3d544bf1ecd4b7993ab29b0d3c9139022299de7a094"
 metafile = true
@@ -363,11 +368,6 @@ metafile = true
 [[files]]
 file = "mods/signed-paintings.pw.toml"
 hash = "4e412582f0e777e04176b1feeca6e2bfcc68e527b2fc27c4970009507cd31334"
-metafile = true
-
-[[files]]
-file = "mods/simple-inventory-mending.pw.toml"
-hash = "2bca48b6e5f89361aaf971de9ac4e6c8354409dc5b05554b7c37e7e10513e664"
 metafile = true
 
 [[files]]
