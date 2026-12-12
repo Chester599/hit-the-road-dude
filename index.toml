@@ -87,7 +87,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "d50e477eefff3ae7885532acd3bb9283df21b623f65b428bb4a42b2194100ef4"
+hash = "91327c518c3b238635a9a249e511bd2fc031e0f55c7a3d1cd6d1f598b1bc87ba"
 metafile = true
 
 [[files]]
