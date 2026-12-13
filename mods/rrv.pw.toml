@@ -1,21 +1,13 @@
-filename = 'reliable-recipe-viewer-8.11.3+26.3-fabric.jar'
-name = 'Reliable Recipe Viewer (RRV)'
-side = 'both'
-x-prismlauncher-loaders = [ 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '8.11.3+26.3-fabric'
+name = "Reliable Recipe Viewer (RRV)"
+filename = "reliable-recipe-viewer-9.0.4+26.3-fabric.jar"
+side = "both"
 
 [download]
-hash = '395edc9ae4256ba2949908280597d4eeb32615b0aebb255421167610215c461b07d288696b10f15b2198bff6eaf1cc4583100bf0e6e0f2b926e80baca79641c1'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/5VolwT6c/versions/SFv9RQKm/reliable-recipe-viewer-8.11.3%2B26.3-fabric.jar'
+url = "https://cdn.modrinth.com/data/5VolwT6c/versions/pgs6rQjH/reliable-recipe-viewer-9.0.4%2B26.3-fabric.jar"
+hash-format = "sha512"
+hash = "e23524f9fc30d03323989880dce95e237a98327ff211d474d52ea75afabfb41344298a674c0aeafab099732f849c0cfe4ba7e03de83f4951e233113a66ad67ec"
 
+[update]
 [update.modrinth]
-mod-id = '5VolwT6c'
-version = 'SFv9RQKm'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'P7dR8mSH'
-type = 'REQUIRED'
+mod-id = "5VolwT6c"
+version = "pgs6rQjH"
