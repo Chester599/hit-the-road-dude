@@ -16,6 +16,11 @@ hash = "f66fd2fb47d034a94e38f60b955f160d4a385ea6fd543d0ad048f6100169b51d"
 metafile = true
 
 [[files]]
+file = "mods/accurate-block-placement-reborn.pw.toml"
+hash = "d3bb1a97db4e24def3a71f6c45516ae76a1633e5bfea502db202744291543e4f"
+metafile = true
+
+[[files]]
 file = "mods/additional-lanterns.pw.toml"
 hash = "dc5685f90cc833ab949952610835869f6d0f04fc89f1b01a93e6164f42b412bb"
 metafile = true
@@ -53,6 +58,11 @@ metafile = true
 [[files]]
 file = "mods/better-advancements.pw.toml"
 hash = "7ed61feae5e6f4cde68f9ead0ae5a0e507114a37b33292e7d5bb4f5d42c5df79"
+metafile = true
+
+[[files]]
+file = "mods/better-sounds-kingtomate.pw.toml"
+hash = "a888de9fd6cde1ca6717378b7b075ac79042bad8d5dfdf8dce3080c9ed159b5d"
 metafile = true
 
 [[files]]
@@ -163,6 +173,11 @@ metafile = true
 [[files]]
 file = "mods/esf.pw.toml"
 hash = "37224e3a2e8785555cb9902d56a30b3cb1d9b6474bdf6b8949fdfcc72aa28279"
+metafile = true
+
+[[files]]
+file = "mods/eunomia.pw.toml"
+hash = "f74b17dc8febfc5e4dc727557b33e9efbb6b39eec3b13a888b8885b97828f827"
 metafile = true
 
 [[files]]
@@ -316,6 +331,11 @@ hash = "302d6d1968fcc11e8f3a7f79ee92cab73be00438980ce949459a3419dc0cc772"
 metafile = true
 
 [[files]]
+file = "mods/olafs-relatively-placed-blocks.pw.toml"
+hash = "33adf2fcf5cb4f23b8fc77aab535988fcb85071185656cab395f3e2444aa1ad9"
+metafile = true
+
+[[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "4cc00f1d294b34907982061e40ab632b62b6d827574636a8a0487e3df9a4c6c1"
 metafile = true
@@ -448,6 +468,11 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "e59b5312948f3a64fea58e6f2afb95e87361c78a6338b5f42ed89c282693d2a0"
+metafile = true
+
+[[files]]
+file = "mods/zannaghs-armor-hider.pw.toml"
+hash = "b851b92b43f87b360b1d020e45f162e37da9fe8f4ec6062ca00ad43359d4f800"
 metafile = true
 
 [[files]]
