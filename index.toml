@@ -6,6 +6,10 @@ hash = "3a86a44cd78e5e68d7524bc747ec0ca01151ff11ddfde2cb51fc94e4bf502ac7"
 preserve = true
 
 [[files]]
+file = "config/resourcepackoverrides.json"
+hash = "9ec98e3d1121ddf1673fd28e697ebf21920d0a988d514837c76b5bebce2076fd"
+
+[[files]]
 file = "config/rrv/client_settings.json"
 hash = "a22a4e1acd8957fa7476415fa6c64a7f539777a3d10f314ddef59c085f193a6d"
 preserve = true
@@ -13,11 +17,6 @@ preserve = true
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "f66fd2fb47d034a94e38f60b955f160d4a385ea6fd543d0ad048f6100169b51d"
-metafile = true
-
-[[files]]
-file = "mods/accurate-block-placement-reborn.pw.toml"
-hash = "d3bb1a97db4e24def3a71f6c45516ae76a1633e5bfea502db202744291543e4f"
 metafile = true
 
 [[files]]
@@ -58,11 +57,6 @@ metafile = true
 [[files]]
 file = "mods/better-advancements.pw.toml"
 hash = "7ed61feae5e6f4cde68f9ead0ae5a0e507114a37b33292e7d5bb4f5d42c5df79"
-metafile = true
-
-[[files]]
-file = "mods/better-sounds-kingtomate.pw.toml"
-hash = "a888de9fd6cde1ca6717378b7b075ac79042bad8d5dfdf8dce3080c9ed159b5d"
 metafile = true
 
 [[files]]
@@ -173,11 +167,6 @@ metafile = true
 [[files]]
 file = "mods/esf.pw.toml"
 hash = "37224e3a2e8785555cb9902d56a30b3cb1d9b6474bdf6b8949fdfcc72aa28279"
-metafile = true
-
-[[files]]
-file = "mods/eunomia.pw.toml"
-hash = "f74b17dc8febfc5e4dc727557b33e9efbb6b39eec3b13a888b8885b97828f827"
 metafile = true
 
 [[files]]
@@ -371,6 +360,11 @@ hash = "9744543fe1f8972c41fdc0ca32013b99f318352ee7f0767681d2679de19e3623"
 metafile = true
 
 [[files]]
+file = "mods/resource-pack-overrides.pw.toml"
+hash = "27ef8e986efd4f8b6e20f9c104d19673b499b45578161883bd1ffc2926f4def0"
+metafile = true
+
+[[files]]
 file = "mods/rightclickharvest.pw.toml"
 hash = "0ddb92859ed9c4e854e919ba55ed0e1f316f316d5dba537991610030d2d1c841"
 metafile = true
@@ -471,18 +465,13 @@ hash = "e59b5312948f3a64fea58e6f2afb95e87361c78a6338b5f42ed89c282693d2a0"
 metafile = true
 
 [[files]]
-file = "mods/zannaghs-armor-hider.pw.toml"
-hash = "b851b92b43f87b360b1d020e45f162e37da9fe8f4ec6062ca00ad43359d4f800"
-metafile = true
-
-[[files]]
 file = "mods/zoomify.pw.toml"
 hash = "5c5736d77c7b9a08fa721aa5c1c647d42bbe9c2535349624aca37fc098bf3477"
 metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "a4928f87a3e4eee12d579751b6e7842cb305927dba188e4e556d6a97ed72cd86"
+hash = "ac2db8ef015cd7b78c6953435681d616dfbded18d7091a9fa62e1bc7f3c1f13c"
 preserve = true
 
 [[files]]
@@ -498,6 +487,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/better-lanterns.pw.toml"
 hash = "acac0a56c6c93818c63e2780532a7a74651de54dbea95a89488106e2287f29da"
+metafile = true
+
+[[files]]
+file = "resourcepacks/bettersound.pw.toml"
+hash = "9e9d968cfcfc46f2454ff4fc04ed6a41a099fa1a443e709a93e3e36c9263121a"
 metafile = true
 
 [[files]]
@@ -573,6 +567,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/iconic-tooltips.pw.toml"
 hash = "2b03a13183f4820e6cc2e74a16a2c18049b6deecd290c9e7a79b8663b51084e7"
+metafile = true
+
+[[files]]
+file = "resourcepacks/invisible-armor-model.pw.toml"
+hash = "8b6f03f8b8ba5b59656680a72c1d50253c885f76575c3836198eb9d948535e2f"
 metafile = true
 
 [[files]]
