@@ -375,11 +375,6 @@ hash = "714f298bed24682a35bab14cb7c885711d83f01547f19a864b92410695217a7e"
 metafile = true
 
 [[files]]
-file = "mods/signed-paintings.pw.toml"
-hash = "4e412582f0e777e04176b1feeca6e2bfcc68e527b2fc27c4970009507cd31334"
-metafile = true
-
-[[files]]
 file = "mods/sodium-extra.pw.toml"
 hash = "55a588626ed951aab90a12bf2683ba169d29d7fe6790aab74ce16407346cf1e3"
 metafile = true
