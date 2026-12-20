@@ -1,33 +1,13 @@
-filename = 'rechiseled-1.2.6a-fabric-mc26.3.jar'
-name = 'Rechiseled'
-side = 'both'
-x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.2.6a-fabric-mc26.3'
+name = "Rechiseled"
+filename = "rechiseled-1.3.0-fabric-mc26.4.jar"
+side = "both"
 
 [download]
-hash = '4cc2b42c5d066ec3b513318a1d1fcc2b58425ce0d114a75fc92a6d19e8a1bd683adcadd0a7576a4043f42b6675e376b24dde0f32dbc5d44decc77a5fff7fb47d'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/B0g2vT6l/versions/iYQqkBMI/rechiseled-1.2.6a-fabric-mc26.3.jar'
+url = "https://cdn.modrinth.com/data/B0g2vT6l/versions/ww8krQZe/rechiseled-1.3.0-fabric-mc26.4.jar"
+hash-format = "sha512"
+hash = "7b3ea28f1891cb4cb29007b9479d787eaa84f86d71b595430e8cf2d063087db81bd05e35fa9e46ae393aa3eac0d40875249360ead67d5755e370777891abe486"
 
+[update]
 [update.modrinth]
-mod-id = 'B0g2vT6l'
-version = 'iYQqkBMI'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'rOUBggPv'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'P7dR8mSH'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'p19vrgc2'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'LN9BxssP'
-type = 'REQUIRED'
+mod-id = "B0g2vT6l"
+version = "ww8krQZe"

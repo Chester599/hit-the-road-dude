@@ -1,13 +1,13 @@
 name = "Collective"
-filename = "collective-26.3.0-8.94.jar"
+filename = "collective-26.4.1-9.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/37iurq40/collective-26.3.0-8.94.jar"
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/XloOtmod/collective-26.4.1-9.5.jar"
 hash-format = "sha512"
-hash = "4e3e15dd780bd9b9b77d3c31eedf2b6e8e6b4f12ee26f62bbfc24143b9e586c8866ef29f34c5e15a0efb6d9b568fbb76982ca787bfe6b81f18972593292700b7"
+hash = "809b81a67f93aae2ffe0ffeeba89428098b223c86e796fbf33bd351b4cd9126c6896a61cffbe96159c5015042967f9c05b1ba61c0d88b4f41906cb154ee9ab6a"
 
 [update]
 [update.modrinth]
 mod-id = "e0M1UDsY"
-version = "37iurq40"
+version = "XloOtmod"

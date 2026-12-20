@@ -1,21 +1,13 @@
-filename = 'ElytraSwapper-fabric-26.3-2.1.0+26.3.jar'
-name = 'Elytra Swapper'
-side = 'client'
-x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '2.1.0+26.3-fabric'
+name = "Elytra Swapper"
+filename = "ElytraSwapper-fabric-26.4.1-2.2.0+26.4.1.jar"
+side = "client"
 
 [download]
-hash = '41c0a88b725c171d94d3745bc2a4ff0f0636c7f5d123301b4a9f298dca00daa799968609901b9c5f6e8886ae58f7853e4730ae3d9055507089f0b7222673b2c7'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/vITmEkpU/versions/FHf5ysTt/ElytraSwapper-fabric-26.3-2.1.0%2B26.3.jar'
+url = "https://cdn.modrinth.com/data/vITmEkpU/versions/X8oNDJTp/ElytraSwapper-fabric-26.4.1-2.2.0%2B26.4.1.jar"
+hash-format = "sha512"
+hash = "a88956be8db870de14e593f6b7255e87ec7a7ca20c201a083cc3ad450f8048857921ee550d04fc507c04d52aa364cd6d37254f1a69082c649c0479b0ebfceb18"
 
+[update]
 [update.modrinth]
-mod-id = 'vITmEkpU'
-version = 'FHf5ysTt'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'P7dR8mSH'
-type = 'REQUIRED'
+mod-id = "vITmEkpU"
+version = "X8oNDJTp"

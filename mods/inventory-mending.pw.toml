@@ -1,13 +1,13 @@
 name = "Inventory Mending"
-filename = "inventorymending-26.3.0-2.0.jar"
+filename = "inventorymending-26.4.1-2.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/y6Ryy40D/versions/H6oeUdaq/inventorymending-26.3.0-2.0.jar"
+url = "https://cdn.modrinth.com/data/y6Ryy40D/versions/hDkSTIvs/inventorymending-26.4.1-2.0.jar"
 hash-format = "sha512"
-hash = "a49cc0e50cf1dc8845f3d2b927f8dbe00d81731aa3c05324ffff00dea7bc31a362fee3716b96eaa1887bf9c83ad693cafae3ff326a8842bee48d110c06d00830"
+hash = "90b248aa0a8881f6bc33a6bfa3e000ea1e30016eba8c9d164b86280819467a4217d1241cd71e95477ff7fee5a1df558a68ee7455c910def45b1d9f3f33e118a5"
 
 [update]
 [update.modrinth]
 mod-id = "y6Ryy40D"
-version = "H6oeUdaq"
+version = "hDkSTIvs"

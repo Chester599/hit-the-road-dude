@@ -1,21 +1,13 @@
-filename = 'lighty-fabric-4.0.1+26.3.jar'
-name = 'Lighty'
-side = 'client'
-x-prismlauncher-loaders = [ 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '4.0.1+26.3'
+name = "Lighty"
+filename = "lighty-fabric-4.1.0+26.4.jar"
+side = "client"
 
 [download]
-hash = 'e606a84b357d36bddbc09b55aea825e158c45ef7b3bb931eb082e6e3379f1fc6b2cdde2f102d5d16b13b3ad7a11bd64ba8c1435c186bc2cca5f131b2486e4eb7'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/yjvKidNM/versions/37cxXiE9/lighty-fabric-4.0.1%2B26.3.jar'
+url = "https://cdn.modrinth.com/data/yjvKidNM/versions/mwSYqyeE/lighty-fabric-4.1.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "edff1d1fdea0713726d7b16fdf802a1129645fe7e615f512e66d55afe276cc5cea38ad090815332044e8f818707853a9418e7ad52306b670d224a36a07b1cbaf"
 
+[update]
 [update.modrinth]
-mod-id = 'yjvKidNM'
-version = '37cxXiE9'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'P7dR8mSH'
-type = 'REQUIRED'
+mod-id = "yjvKidNM"
+version = "mwSYqyeE"

@@ -1,25 +1,13 @@
-filename = 'trashslot-fabric-26.3-26.3.0.2.jar'
-name = 'TrashSlot'
-side = 'both'
-x-prismlauncher-loaders = [ 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '26.3.0.2+fabric-26.3'
+name = "TrashSlot"
+filename = "trashslot-fabric-26.4-26.4.0.1.jar"
+side = "both"
 
 [download]
-hash = '645c6d48e90ceb4e21373a9dba77c56544ab386d2ae2ed3e83fdadab126038e6778ce12007cb012c71d6455c8af7c61eab8d4fe82038d5a6e64d4dad77f271ac'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/vRYk0bv7/versions/q7WqRzFd/trashslot-fabric-26.3-26.3.0.2.jar'
+url = "https://cdn.modrinth.com/data/vRYk0bv7/versions/tEpZjRv8/trashslot-fabric-26.4-26.4.0.1.jar"
+hash-format = "sha512"
+hash = "1e83f04592939626c6d7ccd0d532f62da813d9d97178658f5f3fda4d0140b3bf795b73033909a27f824a4fc43513c20497adf23531c7112de5f956969a01d812"
 
+[update]
 [update.modrinth]
-mod-id = 'vRYk0bv7'
-version = 'q7WqRzFd'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'MBAkmtvl'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'P7dR8mSH'
-type = 'REQUIRED'
+mod-id = "vRYk0bv7"
+version = "tEpZjRv8"

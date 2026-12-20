@@ -6,11 +6,11 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "aae198dec4a96c9705bfd0a2f225da1c3998fee39dde239bb4ce22eac90f1182"
+hash = "3824500bc5ddcd30e26ee64c5d0dc95ac3c13b8c316187835ce16091e8d410d9"
 
 [versions]
 fabric = "0.20.1"
-minecraft = "26.3"
+minecraft = "26.4.1"
 
 [options]
-acceptable-game-versions = []
+acceptable-game-versions = ["26.4"]

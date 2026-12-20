@@ -1,21 +1,13 @@
-filename = 'trade-cycling-fabric-1.0.23+26.3.jar'
-name = 'Trade Cycling'
-side = 'both'
-x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'fabric-1.0.23+26.3'
+name = "Trade Cycling"
+filename = "trade-cycling-fabric-1.0.24+26.4.1.jar"
+side = "both"
 
 [download]
-hash = '5a1a29ac015f1a0ee702db24c28df9191617e3f1e00f31af5e40ba55a05c33088d6f426290684e48f83b32d17ded92a1db6bd355f6af231609f847e5fe483aa2'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/qpPoAL6m/versions/FKbMeHEw/trade-cycling-fabric-1.0.23%2B26.3.jar'
+url = "https://cdn.modrinth.com/data/qpPoAL6m/versions/cfZH2Q9g/trade-cycling-fabric-1.0.24%2B26.4.1.jar"
+hash-format = "sha512"
+hash = "ff350be4464922a266c970a2ae288a04248300062dd15003c80557f73a8dca7e4feccf2616672adbb2d0d1141b1b239f706913e2ec69d2052d89e50e06d5219b"
 
+[update]
 [update.modrinth]
-mod-id = 'qpPoAL6m'
-version = 'FKbMeHEw'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'AhllI99f'
-type = 'OPTIONAL'
+mod-id = "qpPoAL6m"
+version = "cfZH2Q9g"

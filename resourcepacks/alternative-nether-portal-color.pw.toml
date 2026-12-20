@@ -1,18 +1,13 @@
-filename = 'Alternative Nether Portal Color 1.1.0 MC26.3.zip'
-name = 'Alternative Nether Portal Color'
-side = 'client'
-x-prismlauncher-dependencies = []
-x-prismlauncher-loaders = []
-x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.1.0-mc26.3'
+name = "Alternative Nether Portal Color"
+filename = "Alternative Nether Portal Color 1.1.0 MC26.4.zip"
+side = "client"
 
 [download]
-hash = 'def04a6181a9ff61bd2858ce0292a7aafee7aa615f8d1562e92fb7520274fb546bc1531bb93411c6d446d05ffd33149b3d13d3343b61a2e48e161727f39433f8'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/4m4Fwvey/versions/RB0l4Idx/Alternative Nether Portal Color 1.1.0 MC26.3.zip'
+url = "https://cdn.modrinth.com/data/4m4Fwvey/versions/bGoLdM9u/Alternative%20Nether%20Portal%20Color%201.1.0%20MC26.4.zip"
+hash-format = "sha512"
+hash = "ed3c30b86dbf8bee9fb94f22c8b23c613bd5b266e8433820b20336946001b922444e572273ce2ee96a01b313618d980ae7a8b38117080bb4033bfe0834785e5f"
 
+[update]
 [update.modrinth]
-mod-id = '4m4Fwvey'
-version = 'RB0l4Idx'
+mod-id = "4m4Fwvey"
+version = "bGoLdM9u"

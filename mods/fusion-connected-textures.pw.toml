@@ -1,21 +1,13 @@
-filename = 'fusion-1.3.16a-fabric-mc26.3.jar'
-name = 'Fusion (Connected Textures)'
-side = 'both'
-x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.3.16a-fabric-mc26.3'
+name = "Fusion (Connected Textures)"
+filename = "fusion-1.3.18-fabric-mc26.4.jar"
+side = "both"
 
 [download]
-hash = '2133453ed6531b210110d860a440905f7abf2e45e5ed1d1072c06fdc05466d8029dddfeb88ddd0bf2826fd58994d101c4977f60705d3c94e2a5cf62630d95469'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/p19vrgc2/versions/sEYDlGfG/fusion-1.3.16a-fabric-mc26.3.jar'
+url = "https://cdn.modrinth.com/data/p19vrgc2/versions/sQwyHCv2/fusion-1.3.18-fabric-mc26.4.jar"
+hash-format = "sha512"
+hash = "17731b61dc3b717956dbd1935aa8e283de45b166c7bb1cc7d9c16b8524b1db2f89fbec766f86aa33ae20d56ad5a60c3bf82d1e116a44567fbfc4e43d507b18fa"
 
+[update]
 [update.modrinth]
-mod-id = 'p19vrgc2'
-version = 'sEYDlGfG'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'P7dR8mSH'
-type = 'REQUIRED'
+mod-id = "p19vrgc2"
+version = "sQwyHCv2"

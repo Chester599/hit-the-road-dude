@@ -1,13 +1,13 @@
 name = "Resource Pack Overrides"
-filename = "resourcepackoverrides-v26.3.0-mc26.3.x+fabric.jar"
+filename = "resourcepackoverrides-v26.4.0-mc26.4.x+fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/YsFycamt/versions/SpIS4iHy/resourcepackoverrides-v26.3.0-mc26.3.x%2Bfabric.jar"
+url = "https://cdn.modrinth.com/data/YsFycamt/versions/fm8mb267/resourcepackoverrides-v26.4.0-mc26.4.x%2Bfabric.jar"
 hash-format = "sha512"
-hash = "0cdbd1ca168673435156f028301168ab00db1ae506c4967e85f0463c9792d3bde0884f88ec5a2ecd856d6972171502ccac301038f4101d04ac2a1353cb234460"
+hash = "94530678639b33dc0537e78c72dbcddae73cd9f85d3b5e0fa885cd50beffd28f10ba5a8fc30df9fa236bbc72fbe15da19b31cbac63481afc5b16ff8742ea5315"
 
 [update]
 [update.modrinth]
 mod-id = "YsFycamt"
-version = "SpIS4iHy"
+version = "fm8mb267"

@@ -1,21 +1,13 @@
-filename = 'entityculling-fabric-1.12.1-mc26.3.jar'
-name = 'Entity Culling'
-side = 'client'
-x-prismlauncher-loaders = [ 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.12.1'
+name = "Entity Culling"
+filename = "entityculling-fabric-1.12.3-mc26.4.jar"
+side = "client"
 
 [download]
-hash = 'c56e2a19fa98b8ee85d7f46b74966a272f03ec9a8edacd4a6eb629970f19fd4d2a9bddeacb8405f9abdb790a40895244927a28cf5dbbe4dcb65a0b307f493fcb'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/NNAgCjsB/versions/UWpkLRV5/entityculling-fabric-1.12.1-mc26.3.jar'
+url = "https://cdn.modrinth.com/data/NNAgCjsB/versions/kPeEL9g4/entityculling-fabric-1.12.3-mc26.4.jar"
+hash-format = "sha512"
+hash = "5daf2bded02d9c6648bea87febe9d2d5a870b66c36057543126bfb16efe10201ade14fd86a0627c4216f080c2f1cee405217205595d0cba51ef593e5de39d44f"
 
+[update]
 [update.modrinth]
-mod-id = 'NNAgCjsB'
-version = 'UWpkLRV5'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'P7dR8mSH'
-type = 'REQUIRED'
+mod-id = "NNAgCjsB"
+version = "kPeEL9g4"

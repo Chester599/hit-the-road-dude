@@ -1,21 +1,13 @@
-filename = 'walllanterns-3.5.0.jar'
-name = 'Lanterns Belong on Walls'
-side = 'both'
-x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '3.5.0+26.3-fabric'
+name = "Lanterns Belong on Walls"
+filename = "walllanterns-3.6.0.jar"
+side = "both"
 
 [download]
-hash = '4da7d7e080895973e9b7e875234ddf08e8722fc4dcc09cef64a3393e3b3c385d0c034a49443ff634fca10df80109b1e115bfe827a113244c677649847070ec5a'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/V1CFwy2A/versions/CaWXG1Yz/walllanterns-3.5.0.jar'
+url = "https://cdn.modrinth.com/data/V1CFwy2A/versions/hC1vTKvW/walllanterns-3.6.0.jar"
+hash-format = "sha512"
+hash = "bc99aff3831301d5868c7c4dfd7c8e1d5dddc4a39d1b4b89d1e44e456dd12a47a140960d3dbf2572447cb057300faebc225338d5ebb6c76345ff8c73c3b921c1"
 
+[update]
 [update.modrinth]
-mod-id = 'V1CFwy2A'
-version = 'CaWXG1Yz'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'P7dR8mSH'
-type = 'REQUIRED'
+mod-id = "V1CFwy2A"
+version = "hC1vTKvW"
