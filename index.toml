@@ -65,11 +65,6 @@ hash = "66f916f65338794c5d57934838d9206e52c0f39fc3c12599bfa59408822349f2"
 metafile = true
 
 [[files]]
-file = "mods/betterf3.pw.toml"
-hash = "a9a7b9789a3e5f7f51a9cd930dec1c79764bdfa255f565f26d4a81c64c5c2d87"
-metafile = true
-
-[[files]]
 file = "mods/chunk-loaders.pw.toml"
 hash = "6c7565c4a67fc40863dcfd08176e7b8424f47c3d35e2c88d0e8037bd98c0cc84"
 metafile = true
