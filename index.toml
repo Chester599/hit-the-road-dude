@@ -45,13 +45,13 @@ hash = "1e4cbb62199ddcb5a090c581417a364d94fea8fa48a3e1ceab9008ad1c53dcd0"
 metafile = true
 
 [[files]]
-file = "mods/balm.pw.toml"
-hash = "233c37455ef9abd79e988fa82f6e48039d4ffdc5c821f6cb49b4675e0cabd3e8"
+file = "mods/baguettelib.pw.toml"
+hash = "28f0787e1a2fc75869ed817e35e47db97654bb536a4f0c407ae432e5817a28a8"
 metafile = true
 
 [[files]]
-file = "mods/beltborne-lanterns-unofficial-mc-26.x-port.pw.toml"
-hash = "1b7e859c98b5d7955d746b4b6ef89bf7529ed15540650d5e1a011aac5405ec93"
+file = "mods/balm.pw.toml"
+hash = "233c37455ef9abd79e988fa82f6e48039d4ffdc5c821f6cb49b4675e0cabd3e8"
 metafile = true
 
 [[files]]
@@ -425,6 +425,11 @@ hash = "ad34b8dc15495e0257677ccc94db2552b612a53334251c72242c2b56a3110328"
 metafile = true
 
 [[files]]
+file = "mods/travelers-lantern.pw.toml"
+hash = "ea3747454abc346640b1a945411b010ca14013e310b1958e8bdb620a4e1e342a"
+metafile = true
+
+[[files]]
 file = "mods/universal-bone-meal.pw.toml"
 hash = "de7c8b9fb01ea888edf297e7c788eabafb80fc80e11816e63c9e8163f83755ff"
 metafile = true
@@ -440,13 +445,8 @@ hash = "5eae03394199d359885e9e787ce9d27864aaa77521a6ee6aa322f69c0058a23a"
 metafile = true
 
 [[files]]
-file = "mods/voxy.pw.toml"
-hash = "f7c9fbaa7e9a3d92d7ce03770f0731eaa342b0097154f34fb2ae43922f70516a"
-metafile = true
-
-[[files]]
-file = "mods/wakes.pw.toml"
-hash = "b0016a335694e1ee43b860feebb214e94014762e248bdcfa572b9afc6bd0470c"
+file = "mods/wakes-reforged.pw.toml"
+hash = "cb01ddbad0ccea60a8769aaf4c9f80d38854031ce918190a42306419f278f41b"
 metafile = true
 
 [[files]]
