@@ -7,7 +7,7 @@ preserve = true
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "9ec98e3d1121ddf1673fd28e697ebf21920d0a988d514837c76b5bebce2076fd"
+hash = "f2646586ee2c4fb545b6ae87a9b553e0196f5347200f1e549f573cdd79a56455"
 
 [[files]]
 file = "config/rrv/client_settings.json"
@@ -212,11 +212,6 @@ metafile = true
 [[files]]
 file = "mods/immersive-storms.pw.toml"
 hash = "69cb4e192f39ba59c103d0f500af083ebce2c780cfe51a30afdeeb21e4486c85"
-metafile = true
-
-[[files]]
-file = "mods/improved-signs.pw.toml"
-hash = "692b2cda50819c4b2f4509ba6e8e96df8acfe80a59f17a9d20547df18610c582"
 metafile = true
 
 [[files]]
@@ -456,7 +451,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "ac2db8ef015cd7b78c6953435681d616dfbded18d7091a9fa62e1bc7f3c1f13c"
+hash = "2b310d86cfdd7c1d0c447f07dde8a46d44ba53df997ba2d6b19e8dbdce3b3e5a"
 preserve = true
 
 [[files]]
