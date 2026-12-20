@@ -10,7 +10,6 @@
                           "file/FreshAnimations_v1.11.2_26.1+.zip",
                           "file/FA+All_Extensions-v1.10.3.zip",
                           "file/FA+Player-v1.1.zip",
-                          "punchy:punchy",
                           "file/HumanEraVillagersIllagers[3.91.6].zip",
                           "file/HEVI FreshAni Activator Fix 2.zip",
                           "file/Nautilus3D-26.2.zip",
@@ -22,25 +21,15 @@
                           "file/Eggs N Eyes 1.0.7.zip",
                           "file/LowOnFire v26.2§8.zip",
                           "file/Fresh Buckets.zip",
-                          "file/Just 3D Potions 1.2.zip",
                           "file/animated-items 1.21.x-26.4 - v1.7.1.zip",
                           "file/Enchantment Outlines.zip",
                           "file/Re-covered.zip",
                           "file/Iconic Tooltips.zip",
-                          "file/Better_Sounds11.zip",
-                          "file/Invisible Armor Model - 104.0.zip",
                           "file/Default-Dark-Mode-26.4-2026.12.0.zip",
                           "file/Default-Dark-Mode-Expansion-1.19.0+-2026.9.1.zip"
                       ],
     "default_overrides":  {
                               "force_compatible":  true
                           },
-    "pack_overrides":  {
-                           "file/Better_Sounds11.zip":  {
-                                                            "force_compatible":  true
-                                                        },
-                           "file/Invisible Armor Model - 104.0.zip":  {
-                                                                         "force_compatible":  true
-                                                                     }
-                       }
+    "pack_overrides":  {}
 }
