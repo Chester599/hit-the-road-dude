@@ -320,11 +320,6 @@ hash = "a9ce60f4fc38dd4fd81850cf6cd6dbd4edff9b4d412873baf46f137ced10a4ea"
 metafile = true
 
 [[files]]
-file = "mods/olafs-relatively-placed-blocks.pw.toml"
-hash = "33adf2fcf5cb4f23b8fc77aab535988fcb85071185656cab395f3e2444aa1ad9"
-metafile = true
-
-[[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "2b07e703def02d55b9f69817114db2d0437117f0f70a88d14bba979735f4b616"
 metafile = true
