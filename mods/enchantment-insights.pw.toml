@@ -1,0 +1,13 @@
+name = "Enchantment Insights"
+filename = "enchantmentinsights-v26.4.0-mc26.4.x+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/xLSpHE43/versions/O82HsRkK/enchantmentinsights-v26.4.0-mc26.4.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "ef6b6a5cd3f1e55d50d737576dd97c2d9146c78d01182ef5edd91b505e40a5011c69ba76e2a391306dd9523d376c4308762d999939b9f3b54f0feee471e41b04"
+
+[update]
+[update.modrinth]
+mod-id = "xLSpHE43"
+version = "O82HsRkK"

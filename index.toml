@@ -145,8 +145,8 @@ hash = "d2960a638c2aced60cec3e720612710bcfe047701688f61a4dda7f77116ff7cb"
 metafile = true
 
 [[files]]
-file = "mods/enchantment-descriptions.pw.toml"
-hash = "0eac4717581815cc88566070e52eb63b222433ed534a2e5bb2f7c0a30bdba863"
+file = "mods/enchantment-insights.pw.toml"
+hash = "02650abe4a96e1b02c440957c6ee5de5eba64b33d892738612aeb7f482225b09"
 metafile = true
 
 [[files]]
